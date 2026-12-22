@@ -1,0 +1,17 @@
+{
+  "name": "samurai-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт доставки «Самурай»",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "express": "^4.21.2"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true
+  }
+}

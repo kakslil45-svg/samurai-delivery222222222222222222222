@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Самурай — Доставка еды в Якутске</title>
+  <meta name="description" content="Служба доставки «Самурай» в Якутске: роллы, пицца, паназиатская кухня, бургеры и пироги. Работаем круглосуточно.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23ff6b00' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23ff6b00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">САМУРАЙ<span class="logo__dot">.</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link nav__link--active">Главная</a>
+        <a href="menu.html" class="nav__link">Меню</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__phone"><a href="tel:+79246640333">+7 (924) 664-03-33</a></div>
+      <div class="header__auth">
+        <button class="auth-btn" id="auth-open-btn" type="button">Войти</button>
+        <div class="auth-user" id="auth-user" hidden>
+          <span class="auth-user__name" id="auth-user-name"></span>
+          <button class="auth-btn" id="logout-btn" type="button">Выйти</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+      <svg class="hero__deco hero__deco--1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+      <svg class="hero__deco hero__deco--2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21 4.5 5.5a15 15 0 0 1 15 0z"/><path d="M6 8.5a12 12 0 0 1 12 0"/><circle cx="10" cy="12" r="1"/><circle cx="13.5" cy="15.5" r="1"/></svg>
+      <svg class="hero__deco hero__deco--3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h16a8 8 0 0 1-16 0z"/><path d="M7 14 18 4m-7 10L20 6"/></svg>
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Доставка по Якутску 24/7</span>
+          <h1 class="hero__title">Доставка еды <span>«Самурай»</span></h1>
+          <p class="hero__subtitle">Свежие роллы, пицца, паназиатская кухня, шаурма, бургеры и пироги. Готовим после заказа и привозим горячим — работаем круглосуточно.</p>
+          <div class="hero__actions">
+            <a href="menu.html" class="btn">Перейти в меню</a>
+            <a href="#about" class="btn btn--ghost">Узнать больше</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="section" id="about">
+      <div class="container">
+        <span class="section__label">О нашей службе</span>
+        <h2 class="section__title">Кормим Якутск вкусно с 2018 года</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>Служба доставки «Самурай» работает в Якутске с 2018 года. За это время мы стали одной из самых популярных служб доставки японской, итальянской и паназиатской кухни в городе.</p>
+            <p>Мы сотрудничаем только с проверенными поставщиками, а наши повара имеют многолетний опыт работы в лучших ресторанах. Каждый заказ готовится индивидуально после его оформления.</p>
+            <p>Наша миссия — сделать вкусную еду доступной и удобной для каждого жителя Якутска.</p>
+          </div>
+          <div class="about__stats">
+            <div class="stat"><span class="stat__value">6+</span><span class="stat__label">лет на рынке</span></div>
+            <div class="stat"><span class="stat__value">50 000+</span><span class="stat__label">выполненных заказов</span></div>
+            <div class="stat"><span class="stat__value">45 мин</span><span class="stat__label">среднее время доставки</span></div>
+            <div class="stat"><span class="stat__value" id="stat-rating">4.8</span><span class="stat__label">средняя оценка клиентов</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section section--white">
+      <div class="container">
+        <span class="section__label">Наши преимущества</span>
+        <h2 class="section__title">Почему выбирают нас</h2>
+        <div class="features">
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4"/><path d="M12 2v3"/><circle cx="12" cy="13" r="8"/><path d="m12 13 3-3"/></svg></span>
+            <h3>Быстрая доставка</h3>
+            <p>Доставим ваш заказ за 45 минут или он будет бесплатным.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+            <h3>Свежие продукты</h3>
+            <p>Используем только качественные ингредиенты от проверенных поставщиков.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2"/></svg></span>
+            <h3>Удобный заказ</h3>
+            <p>Оформляйте заказ с любого устройства: ПК, планшет или смартфон.</p>
+          </article>
+          <article class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span>
+            <h3>Оплата любым способом</h3>
+            <p>Принимаем оплату картой онлайн, наличными при получении.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <span class="section__label">Отзывы клиентов</span>
+        <h2 class="section__title">Что говорят наши клиенты</h2>
+
+        <div class="review-form-card" id="review-form-card" hidden>
+          <h3 class="review-form__title">Оставить отзыв</h3>
+          <form id="review-form">
+            <div class="star-input" id="star-input" aria-label="Ваша оценка">
+              <button type="button" class="star-input__star star-input__star--on" data-value="1" aria-label="1 звезда">★</button>
+              <button type="button" class="star-input__star star-input__star--on" data-value="2" aria-label="2 звезды">★</button>
+              <button type="button" class="star-input__star star-input__star--on" data-value="3" aria-label="3 звезды">★</button>
+              <button type="button" class="star-input__star star-input__star--on" data-value="4" aria-label="4 звезды">★</button>
+              <button type="button" class="star-input__star star-input__star--on" data-value="5" aria-label="5 звёзд">★</button>
+            </div>
+            <textarea id="review-text" rows="3" maxlength="1000" placeholder="Расскажите о заказе (минимум 10 символов)" required></textarea>
+            <div class="review-form__bottom">
+              <span class="form-msg" id="review-msg"></span>
+              <button class="btn btn--small" type="submit" id="review-submit">Отправить отзыв</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="review-login-hint" id="review-login-hint">
+          <p>Отзывы могут оставлять только зарегистрированные клиенты.</p>
+          <button class="btn btn--small" id="review-login-btn" type="button">Войти / зарегистрироваться</button>
+        </div>
+
+        <div class="reviews" id="reviews-list">
+          <p class="reviews__empty">Загрузка отзывов…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и карта -->
+    <section class="section section--white" id="contacts">
+      <div class="container">
+        <span class="section__label">Где мы находимся</span>
+        <h2 class="section__title">Контакты</h2>
+        <div class="contacts">
+          <div class="contacts__info">
+            <div class="contacts__item">
+              <span class="contacts__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div>
+                <span class="contacts__label">Адрес</span>
+                <span class="contacts__value">г. Якутск, ул. Лермонтова, 69</span>
+              </div>
+            </div>
+            <div class="contacts__item">
+              <span class="contacts__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div>
+                <span class="contacts__label">Телефоны</span>
+                <a class="contacts__value" href="tel:+79246640333">+7 (924) 664-03-33</a>
+                <a class="contacts__value" href="tel:+79142733123">+7 (914) 273-31-23</a>
+              </div>
+            </div>
+            <div class="contacts__item">
+              <span class="contacts__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <div>
+                <span class="contacts__label">Email</span>
+                <a class="contacts__value" href="mailto:info@samurai-food.ru">info@samurai-food.ru</a>
+              </div>
+            </div>
+            <div class="contacts__item">
+              <span class="contacts__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+              <div>
+                <span class="contacts__label">Режим работы</span>
+                <span class="contacts__value">Круглосуточно, без выходных</span>
+              </div>
+            </div>
+            <a class="contacts__map-link" href="https://yandex.ru/maps/?text=Якутск%2C%20улица%20Лермонтова%2C%2069" target="_blank" rel="noopener">Открыть в Яндекс.Картах <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+          </div>
+          <div class="contacts__map">
+            <iframe src="https://yandex.ru/map-widget/v1/?text=Якутск%2C%20улица%20Лермонтова%2C%2069&amp;z=16" title="Мы на карте: Якутск, улица Лермонтова, 69" loading="lazy" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">САМУРАЙ<span class="logo__dot">.</span></a>
+          <p class="footer__about">Доставка еды в Якутске с 2018 года. Роллы, пицца, паназиатская кухня — круглосуточно.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Навигация</h3>
+          <a class="footer__link" href="index.html">Главная</a>
+          <a class="footer__link" href="menu.html">Меню</a>
+          <a class="footer__link" href="#reviews">Отзывы</a>
+          <a class="footer__link" href="#contacts">Контакты</a>
+          <a class="footer__link" href="admin.html">Панель персонала</a>
+        </div>
+        <div>
+          <h3 class="footer__title">Контакты</h3>
+          <p class="footer__text">г. Якутск, ул. Лермонтова, 69</p>
+          <a class="footer__link" href="tel:+79246640333">+7 (924) 664-03-33</a>
+          <a class="footer__link" href="tel:+79142733123">+7 (914) 273-31-23</a>
+          <p class="footer__text">Круглосуточно</p>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2026 Служба доставки «Самурай». Все права защищены.</div>
+    </div>
+  </footer>
+
+  <!-- Окно входа / регистрации -->
+  <div class="modal" id="auth-modal">
+    <div class="modal__overlay" id="auth-overlay"></div>
+    <div class="modal__content modal__content--auth">
+      <button class="modal__close" id="auth-modal-close" aria-label="Закрыть">×</button>
+      <h2 class="modal__title" id="auth-title">Вход</h2>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab auth-tab--active" id="tab-login">Вход</button>
+        <button type="button" class="auth-tab" id="tab-register">Регистрация</button>
+      </div>
+      <form id="auth-form" class="checkout-form">
+        <div class="form-group" id="auth-name-group" hidden>
+          <label for="auth-name">Имя</label>
+          <input type="text" id="auth-name" placeholder="Как вас зовут" maxlength="40">
+        </div>
+        <div class="form-group">
+          <label for="auth-email">Email</label>
+          <input type="email" id="auth-email" placeholder="you@mail.ru" required>
+        </div>
+        <div class="form-group">
+          <label for="auth-password">Пароль</label>
+          <input type="password" id="auth-password" placeholder="Минимум 6 символов" minlength="6" required>
+        </div>
+        <p class="form-msg form-msg--error" id="auth-msg"></p>
+        <button class="btn btn--full" type="submit" id="auth-submit">Войти</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="icons.js"></script>
+  <script src="ui.js"></script>
+  <script src="reviews.js"></script>
+  <script src="promos.js"></script>
+
+</body>
+</html>
