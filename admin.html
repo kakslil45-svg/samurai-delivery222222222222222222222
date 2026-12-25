@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Панель персонала — Самурай</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23ff6b00' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23ff6b00'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="ad-body">
+
+  <header class="ad-top">
+    <div class="ad-top__in">
+      <a href="index.html" class="logo">САМУРАЙ<span class="logo__dot">.</span></a>
+      <span class="ad-top__tag">Панель персонала</span>
+      <nav class="ad-top__nav"><a href="index.html">Сайт</a><a href="menu.html">Меню</a></nav>
+      <div class="ad-top__user" id="ad-user" hidden>
+        <span id="ad-user-name"></span>
+        <button type="button" class="ad-btn ad-btn--ghost" id="ad-logout">Выйти</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="ad-login" id="ad-login">
+    <form class="ad-login__card" id="ad-login-form">
+      <span class="ad-login__icon" id="ad-login-icon" aria-hidden="true"></span>
+      <h1>Вход для персонала</h1>
+      <p>Блюда, акции, отзывы и стоп-лист доступны только сотрудникам.</p>
+      <label for="ad-email">Email</label>
+      <input type="email" id="ad-email" value="admin@samurai.ru" required>
+      <label for="ad-pass">Пароль</label>
+      <input type="password" id="ad-pass" placeholder="Пароль" required>
+      <p class="ad-err" id="ad-login-err"></p>
+      <button class="btn btn--full" type="submit" id="ad-login-btn">Войти</button>
+      <p class="ad-login__hint">Демо-доступ: admin@samurai.ru · admin123</p>
+    </form>
+  </main>
+
+  <main class="ad-main" id="ad-main" hidden>
+    <div class="ad-stats">
+      <div class="ad-stat"><span class="ad-stat__v" id="st-dishes">0</span><span class="ad-stat__l">блюд в меню</span></div>
+      <div class="ad-stat ad-stat--promo"><span class="ad-stat__v" id="st-promos">0</span><span class="ad-stat__l">активных акций</span></div>
+      <div class="ad-stat ad-stat--warn"><span class="ad-stat__v" id="st-stop">0</span><span class="ad-stat__l">блюд в стопе</span></div>
+      <div class="ad-stat"><span class="ad-stat__v" id="st-reviews">0</span><span class="ad-stat__l">отзывов</span></div>
+      <div class="ad-stat"><span class="ad-stat__v" id="st-avg">—</span><span class="ad-stat__l">средняя оценка</span></div>
+    </div>
+
+    <div class="ad-tabs">
+      <button type="button" class="ad-tab ad-tab--on" data-tab="dishes">Блюда меню</button>
+      <button type="button" class="ad-tab" data-tab="promos">Акции и новинки</button>
+      <button type="button" class="ad-tab" data-tab="stop">Стоп-лист</button>
+      <button type="button" class="ad-tab" data-tab="reviews">Отзывы</button>
+    </div>
+
+    <section class="ad-panel" id="tab-dishes">
+      <div class="ad-toolbar">
+        <input type="search" id="ds-search" class="ad-input" placeholder="Найти блюдо…">
+        <select id="ds-cat" class="ad-input"><option value="all">Все категории</option></select>
+        <select id="ds-status" class="ad-input">
+          <option value="all">Все блюда</option><option value="promo">Со скидкой</option>
+          <option value="new">Новинки</option><option value="stop">В стопе</option><option value="hidden">Скрытые</option>
+        </select>
+        <select id="ds-sort" class="ad-input">
+          <option value="cat">По категории</option><option value="price-up">Цена ↑</option>
+          <option value="price-down">Цена ↓</option><option value="name">По названию</option><option value="recent">Сначала новые</option>
+        </select>
+        <button type="button" class="ad-btn ad-btn--primary" id="ds-new"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Новое блюдо</button>
+        <button type="button" class="ad-btn ad-btn--light" id="ds-cat-new"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Категория</button>
+      </div>
+      <div class="ad-list" id="ds-list"></div>
+    </section>
+
+    <section class="ad-panel" id="tab-promos" hidden>
+      <div class="ad-toolbar">
+        <input type="search" id="pr-search" class="ad-input" placeholder="Поиск по заголовку…">
+        <select id="pr-kind" class="ad-input">
+          <option value="all">Все типы</option><option value="promo">Акции</option><option value="new">Новинки</option><option value="news">Новости</option>
+        </select>
+        <select id="pr-status" class="ad-input">
+          <option value="all">Все</option><option value="on">Опубликованные</option><option value="off">Скрытые</option>
+        </select>
+        <button type="button" class="ad-btn ad-btn--primary" id="pr-new"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Добавить</button>
+      </div>
+      <div class="ad-list" id="pr-list"></div>
+    </section>
+
+    <section class="ad-panel" id="tab-stop" hidden>
+      <div class="ad-toolbar">
+        <input type="search" id="sp-search" class="ad-input" placeholder="Найти блюдо…">
+        <select id="sp-cat" class="ad-input"><option value="all">Все категории</option></select>
+        <select id="sp-status" class="ad-input">
+          <option value="all">Все блюда</option><option value="stop">Только в стопе</option><option value="ok">Только доступные</option>
+        </select>
+      </div>
+      <div class="ad-list" id="sp-list"></div>
+      <div class="ad-foot"><button type="button" class="ad-btn ad-btn--danger" id="sp-clear">Снять весь стоп-лист</button></div>
+    </section>
+
+    <section class="ad-panel" id="tab-reviews" hidden>
+      <div class="ad-toolbar">
+        <input type="search" id="rv-search" class="ad-input" placeholder="Поиск по автору или тексту…">
+        <select id="rv-rating" class="ad-input">
+          <option value="all">Любая оценка</option><option value="5">5 звёзд</option><option value="4">4 звезды</option>
+          <option value="3">3 звезды</option><option value="2">2 звезды</option><option value="1">1 звезда</option>
+        </select>
+        <select id="rv-sort" class="ad-input">
+          <option value="new">Сначала новые</option><option value="old">Сначала старые</option>
+          <option value="low">Сначала низкие оценки</option><option value="high">Сначала высокие оценки</option>
+        </select>
+      </div>
+      <div class="ad-bulk" id="rv-bulk" hidden>
+        <span id="rv-bulk-count"></span>
+        <button type="button" class="ad-btn ad-btn--danger" id="rv-bulk-del">Удалить выбранные</button>
+        <button type="button" class="ad-btn ad-btn--light" id="rv-bulk-clear">Снять выделение</button>
+      </div>
+      <div class="ad-list" id="rv-list"></div>
+    </section>
+  </main>
+
+  <div class="ad-scrim" id="ad-scrim" hidden></div>
+
+  <!-- Редактор блюда -->
+  <aside class="ad-drawer" id="dish-drawer" hidden>
+    <div class="ad-drawer__head">
+      <h3 id="de-h">Новое блюдо</h3>
+      <button type="button" class="ad-drawer__close" data-close aria-label="Закрыть">×</button>
+    </div>
+    <form class="ad-drawer__body" id="de-form">
+      <div class="de-preview" id="de-preview"><span>Фото блюда</span></div>
+      <label class="ad-field"><span>Название</span>
+        <input type="text" id="de-name" class="ad-input" maxlength="120" placeholder="Например: Ролл с тунцом" required>
+      </label>
+      <label class="ad-field"><span>Категория</span>
+        <select id="de-cat" class="ad-input" required></select>
+      </label>
+      <div class="ad-field-row">
+        <label class="ad-field"><span>Цена, ₽</span><input type="number" id="de-price" class="ad-input" min="0" step="1" placeholder="450" required></label>
+        <label class="ad-field"><span>Выход</span><input type="text" id="de-weight" class="ad-input" maxlength="40" placeholder="250 г"></label>
+      </div>
+      <label class="ad-field"><span>Состав</span>
+        <textarea id="de-desc" class="ad-input" rows="3" maxlength="600" placeholder="Рис, нори, тунец, огурец, соус"></textarea>
+      </label>
+      <label class="ad-field"><span>Фото: ссылка</span>
+        <input type="text" id="de-image" class="ad-input" maxlength="300" placeholder="images/menu/roll-tunec.jpg">
+      </label>
+      <label class="ad-field"><span>…или загрузить файл (JPG, PNG, WebP — любого размера)</span>
+        <input type="file" id="de-file" class="ad-input" accept="image/jpeg,image/png,image/webp">
+      </label>
+      <label class="ad-toggle"><input type="checkbox" id="de-hidden"><span>Скрыть блюдо из меню</span></label>
+      <p class="ad-err" id="de-err"></p>
+      <div class="ad-drawer__foot">
+        <button type="submit" class="btn btn--full" id="de-save">Сохранить блюдо</button>
+        <button type="button" class="ad-btn ad-btn--light" data-close>Отмена</button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Редактор публикации -->
+  <aside class="ad-drawer" id="promo-drawer" hidden>
+    <div class="ad-drawer__head">
+      <h3 id="pe-h">Новая публикация</h3>
+      <button type="button" class="ad-drawer__close" data-close aria-label="Закрыть">×</button>
+    </div>
+    <form class="ad-drawer__body" id="pe-form">
+      <label class="ad-field"><span>Тип публикации</span>
+        <select id="pe-kind" class="ad-input">
+          <option value="promo">Акция — скидка или спецпредложение</option>
+          <option value="new">Новинка — новое блюдо</option>
+          <option value="news">Новость — объявление службы</option>
+        </select>
+      </label>
+      <label class="ad-field"><span>Заголовок</span>
+        <input type="text" id="pe-title" class="ad-input" maxlength="90" placeholder="Сет недели со скидкой 20%" required>
+      </label>
+      <label class="ad-field"><span>Описание</span>
+        <textarea id="pe-text" class="ad-input" rows="4" maxlength="600" placeholder="Что входит, условия, срок действия"></textarea>
+      </label>
+      <label class="ad-field"><span>Привязать к блюду</span>
+        <select id="pe-dish" class="ad-input"><option value="">Без привязки</option></select>
+      </label>
+      <label class="ad-field"><span>Категория для перехода</span>
+        <select id="pe-cat" class="ad-input"><option value="">Не указана</option></select>
+      </label>
+      <label class="ad-field"><span>Ярлык на карточке</span>
+        <select id="pe-badge" class="ad-input">
+          <option value="">Автоматически</option><option value="Акция">Акция</option><option value="Новинка">Новинка</option>
+          <option value="Хит">Хит</option><option value="Выгодно">Выгодно</option>
+        </select>
+      </label>
+      <div class="ad-field-row">
+        <label class="ad-field"><span>Обычная цена, ₽</span><input type="number" id="pe-old" class="ad-input" min="0" step="1"></label>
+        <label class="ad-field"><span>Цена по акции, ₽</span><input type="number" id="pe-price" class="ad-input" min="0" step="1"></label>
+      </div>
+      <p class="de-hint" id="pe-off"></p>
+      <label class="ad-toggle"><input type="checkbox" id="pe-active" checked><span>Опубликовать на сайте</span></label>
+      <p class="ad-err" id="pe-err"></p>
+      <div class="ad-drawer__foot">
+        <button type="submit" class="btn btn--full" id="pe-save">Сохранить</button>
+        <button type="button" class="ad-btn ad-btn--light" data-close>Отмена</button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Новая категория -->
+  <aside class="ad-drawer ad-drawer--sm" id="cat-drawer" hidden>
+    <div class="ad-drawer__head">
+      <h3>Новая категория</h3>
+      <button type="button" class="ad-drawer__close" data-close aria-label="Закрыть">×</button>
+    </div>
+    <form class="ad-drawer__body" id="ce-form">
+      <label class="ad-field"><span>Название</span><input type="text" id="ce-title" class="ad-input" maxlength="60" placeholder="Напитки" required></label>
+      <label class="ad-field"><span>Код (латиницей)</span><input type="text" id="ce-id" class="ad-input" maxlength="40" placeholder="drinks"></label>
+      <label class="ad-field"><span>Значок</span>
+        <div class="ad-icon-pick"><span class="ad-icon-pick__prev" id="ce-prev" aria-hidden="true"></span><select id="ce-icon" class="ad-input"></select></div>
+      </label>
+      <p class="ad-err" id="ce-err"></p>
+      <div class="ad-drawer__foot">
+        <button type="submit" class="btn btn--full">Создать категорию</button>
+        <button type="button" class="ad-btn ad-btn--light" data-close>Отмена</button>
+      </div>
+    </form>
+  </aside>
+
+  <script src="icons.js"></script>
+  <script src="ui.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

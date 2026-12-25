@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Самурай | Доставка еды в Якутске</title>
+  <meta name="description" content="Меню службы доставки «Самурай»: роллы, пицца, паназиатская кухня, бургеры, пироги и буузы. Доставка по Якутску 24/7.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23ff6b00' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23ff6b00'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">САМУРАЙ<span class="logo__dot">.</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="menu.html" class="nav__link nav__link--active">Меню</a>
+        <a href="index.html#about" class="nav__link">О нас</a>
+        <a href="index.html#reviews" class="nav__link">Отзывы</a>
+        <a href="index.html#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__phone"><a href="tel:+79246640333">+7 (924) 664-03-33</a></div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container menu-layout">
+
+      <!-- Категории -->
+      <aside class="menu-sidebar">
+        <h2 class="menu-sidebar__title">Категории</h2>
+        <nav class="menu-nav" id="menu-nav">
+          <button class="menu-nav__btn menu-nav__btn--active" data-category="salads"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M8 13V9m4 4V6m4 7V9"/></svg>Салаты<span class="menu-nav__count">7</span></button>
+          <button class="menu-nav__btn" data-category="ufo"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="13" rx="9" ry="3.5"/><path d="M7.5 11a4.5 4.5 0 0 1 9 0"/></svg>УФО бургеры<span class="menu-nav__count">6</span></button>
+          <button class="menu-nav__btn" data-category="korean"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16a8 8 0 0 1-16 0z"/><path d="M9 9V6m6 3V6"/></svg>Корейская кухня<span class="menu-nav__count">8</span></button>
+          <button class="menu-nav__btn" data-category="noodles"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16a8 8 0 0 1-16 0z"/><path d="M7 14 18 4m-7 10L20 6"/></svg>Лапша и рис<span class="menu-nav__count">6</span></button>
+          <button class="menu-nav__btn" data-category="pizza"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 4.5 5.5a15 15 0 0 1 15 0z"/><path d="M6 8.5a12 12 0 0 1 12 0"/><circle cx="10" cy="12" r="1"/><circle cx="13.5" cy="15.5" r="1"/></svg>Пицца<span class="menu-nav__count">8</span></button>
+          <button class="menu-nav__btn" data-category="hot-rolls"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 6.5 6 10a6 6 0 0 1-12 0c0-2 1-3.8 2.5-5.5.5 1.5 1.5 2.5 2.5 2.5C11 8 11 5.5 12 3z"/></svg>Горячие роллы<span class="menu-nav__count">10</span></button>
+          <button class="menu-nav__btn" data-category="rolls"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Роллы<span class="menu-nav__count">17</span></button>
+          <button class="menu-nav__btn" data-category="sets"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Наборы<span class="menu-nav__count">10</span></button>
+          <button class="menu-nav__btn" data-category="baked-rolls"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><circle cx="12" cy="15" r="2"/><path d="M8 6c1-1.5 2 1.5 3 0m2 0c1-1.5 2 1.5 3 0"/></svg>Запеченные роллы<span class="menu-nav__count">7</span></button>
+          <button class="menu-nav__btn" data-category="fried"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 10 5.5 20h13l-1-10"/><path d="M8.5 10V4m3.5 6V3m3.5 7V4"/><path d="M5.5 13h13"/></svg>Фритюрные блюда<span class="menu-nav__count">6</span></button>
+          <button class="menu-nav__btn" data-category="pizza-rolls"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 12V4m0 8 6.5 4.5"/></svg>Пицца-роллы<span class="menu-nav__count">4</span></button>
+          <button class="menu-nav__btn" data-category="snacks"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 21 5 10.5a7 7 0 0 1 14 0L15.5 21z"/><path d="M5 10.5h14"/></svg>Закуски<span class="menu-nav__count">3</span></button>
+          <button class="menu-nav__btn" data-category="hot"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path d="M3 11h18m-12-3c0-2 6-2 6 0"/></svg>Горячее<span class="menu-nav__count">5</span></button>
+          <button class="menu-nav__btn" data-category="pies"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 13c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5"/><path d="M9.5 10V8.5m5 1.5V8.5"/></svg>Пироги<span class="menu-nav__count">7</span></button>
+          <button class="menu-nav__btn" data-category="buuzy"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17a7 7 0 0 1 14 0v1H5z"/><path d="M9 11.5V9.5m3 1V8m3 3.5V9.5"/></svg>Буузы, гедза<span class="menu-nav__count">4</span></button>
+          <button class="menu-nav__btn" data-category="burgers"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10a7.5 7.5 0 0 1 15 0z"/><path d="M4.5 13.5h15"/><path d="M4.5 16h15v.5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z"/></svg>Бургеры<span class="menu-nav__count">6</span></button>
+        </nav>
+      </aside>
+
+      <!-- Товары -->
+      <div class="menu-main">
+        <div id="promo-slot"></div>
+      <div class="menu-content">
+
+        <!-- ===== САЛАТЫ ===== -->
+        <section class="menu-category menu-category--active" data-category="salads">
+          <h2 class="menu-category__title">Салаты</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/korea-kurica.jpg" alt="Корейский с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Корейский с курицей</h3>
+                <span class="product__weight">169 г</span>
+                <p class="product__desc">Лист салата 15 г, огурцы 20 г, морковь 20 г, маринованный дайкон 20 г, болгарский перец 20 г, курица терияки 40 г, соус кимчи 10 г, древесные грибы 24 г.</p>
+                <div class="product__bottom"><span class="product__price">429 ₽</span><button class="btn btn--small add-to-cart" data-name="Корейский с курицей" data-price="429">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/korea-semga.jpg" alt="Корейский с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Корейский с семгой</h3>
+                <span class="product__weight">169 г</span>
+                <p class="product__desc">Лист салата 15 г, огурцы 20 г, морковь 20 г, маринованный дайкон 20 г, болгарский перец 20 г, семга 40 г, соус кимчи 10 г, древесные грибы 24 г.</p>
+                <div class="product__bottom"><span class="product__price">519 ₽</span><button class="btn btn--small add-to-cart" data-name="Корейский с семгой" data-price="519">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/cezar-kurica.jpg" alt="Цезарь с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Цезарь с курицей</h3>
+                <span class="product__weight">170 г</span>
+                <p class="product__desc">Лист салата 50 г, курица терияки 50 г, сыр пармезан 10 г, гренки 10 г, черри 30 г, соус цезарь 20 г.</p>
+                <div class="product__bottom"><span class="product__price">409 ₽</span><button class="btn btn--small add-to-cart" data-name="Цезарь с курицей" data-price="409">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/cezar-krevetki.jpg" alt="Цезарь с креветками" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Цезарь с креветками</h3>
+                <span class="product__weight">170 г</span>
+                <p class="product__desc">Лист салата 50 г, тигровые креветки 50 г, сыр пармезан 10 г, гренки 10 г, черри 30 г, соус цезарь 20 г.</p>
+                <div class="product__bottom"><span class="product__price">529 ₽</span><button class="btn btn--small add-to-cart" data-name="Цезарь с креветками" data-price="529">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/cezar-semga.jpg" alt="Цезарь с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Цезарь с семгой</h3>
+                <span class="product__weight">170 г</span>
+                <p class="product__desc">Лист салата 50 г, семга 50 г, сыр пармезан 10 г, гренки 10 г, черри 30 г, соус цезарь 20 г.</p>
+                <div class="product__bottom"><span class="product__price">539 ₽</span><button class="btn btn--small add-to-cart" data-name="Цезарь с семгой" data-price="539">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/kimchi.jpg" alt="Кимчи" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Кимчи</h3>
+                <span class="product__weight">150 г</span>
+                <p class="product__desc">Пекинская капуста, морковь, зелёный лук, острый соус кимчи.</p>
+                <div class="product__bottom"><span class="product__price">290 ₽</span><button class="btn btn--small add-to-cart" data-name="Кимчи" data-price="290">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/morkov-koreyski.jpg" alt="Морковь по-корейски" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Морковь по-корейски</h3>
+                <span class="product__weight">160 г</span>
+                <p class="product__desc">Морковь по-корейски со специями, лист салата.</p>
+                <div class="product__bottom"><span class="product__price">260 ₽</span><button class="btn btn--small add-to-cart" data-name="Морковь по-корейски" data-price="260">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== УФО БУРГЕРЫ ===== -->
+        <section class="menu-category" data-category="ufo">
+          <h2 class="menu-category__title">УФО бургеры</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ufo-detskaya.jpg" alt="УФО Детская" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">УФО Детская</h3>
+                <span class="product__weight">205 г</span>
+                <p class="product__desc">Булочка для гамбургеров 80 г, наггетсы 40 г, помидор 30 г, лист салата 5 г, сыр моцарелла 20 г, соус бургер гурмикс 30 г.</p>
+                <div class="product__bottom"><span class="product__price">450 ₽</span><button class="btn btn--small add-to-cart" data-name="УФО Детская" data-price="450">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ufo-chiken.jpg" alt="УФО Чикен" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">УФО Чикен</h3>
+                <span class="product__weight">195 г</span>
+                <p class="product__desc">Булочка для гамбургеров 80 г, курица терияки 40 г, помидор 30 г, лист салата 5 г, болгарский перец 10 г, карамелизированный лук 10 г, соус бургер гурмикс 20 г.</p>
+                <div class="product__bottom"><span class="product__price">400 ₽</span><button class="btn btn--small add-to-cart" data-name="УФО Чикен" data-price="400">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ufo-pusan.jpg" alt="УФО Пусан" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">УФО Пусан</h3>
+                <span class="product__weight">185 г</span>
+                <p class="product__desc">Булочка для гамбургеров 80 г, фарш для гамбургеров 30 г, салат кимчи 30 г, соус бургер гурмикс 20 г, помидор 20 г.</p>
+                <div class="product__bottom"><span class="product__price">410 ₽</span><button class="btn btn--small add-to-cart" data-name="УФО Пусан" data-price="410">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ufo-chizburger.jpg" alt="УФО Чизбургер" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">УФО Чизбургер</h3>
+                <span class="product__weight">235 г</span>
+                <p class="product__desc">Булочка для гамбургеров 80 г, фарш для гамбургеров 50 г, помидор 30 г, лист салата 5 г, карамелизированный лук 10 г, болгарский перец 10 г, сыр моцарелла 20 г, соус бургер гурмикс 30 г.</p>
+                <div class="product__bottom"><span class="product__price">430 ₽</span><button class="btn btn--small add-to-cart" data-name="УФО Чизбургер" data-price="430">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ufo-burger.jpg" alt="УФО Бургер" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">УФО Бургер</h3>
+                <span class="product__weight">215 г</span>
+                <p class="product__desc">Булочка для гамбургеров 80 г, фарш для гамбургеров 50 г, помидор 30 г, лист салата 5 г, карамелизированный лук 10 г, болгарский перец 10 г, соус бургер гурмикс 30 г.</p>
+                <div class="product__bottom"><span class="product__price">405 ₽</span><button class="btn btn--small add-to-cart" data-name="УФО Бургер" data-price="405">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ufo-hot.jpg" alt="УФО Хот" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">УФО Хот</h3>
+                <span class="product__weight">≈160 г</span>
+                <p class="product__desc">Булочка для гамбургеров 80 г, пепперони, перец халапеньо 10 г, сыр моцарелла, лист салата 5 г, соус бургер гурмикс 30 г, острый соус капсацин 2 г, помидор 10 г.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="УФО Хот" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== КОРЕЙСКАЯ КУХНЯ ===== -->
+        <section class="menu-category" data-category="korean">
+          <h2 class="menu-category__title">Корейская кухня</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/poke-semga.jpg" alt="Поке с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Поке с семгой</h3>
+                <span class="product__weight">400 г</span>
+                <p class="product__desc">Рис, семга, огурцы, дайкон, черри, древесные грибы, вакаме, соус.</p>
+                <div class="product__bottom"><span class="product__price">500 ₽</span><button class="btn btn--small add-to-cart" data-name="Поке с семгой" data-price="500">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/poke-krevetki.jpg" alt="Поке с креветками" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Поке с креветками</h3>
+                <span class="product__weight">400 г</span>
+                <p class="product__desc">Рис, тигровые креветки, огурцы, дайкон, черри, вакаме, соус.</p>
+                <div class="product__bottom"><span class="product__price">480 ₽</span><button class="btn btn--small add-to-cart" data-name="Поке с креветками" data-price="480">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/poke-kurica.jpg" alt="Поке с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Поке с курицей</h3>
+                <span class="product__weight">400 г</span>
+                <p class="product__desc">Рис, курица терияки, огурцы, дайкон, черри, вакаме, соус.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="Поке с курицей" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/bibimbap-kurica.jpg" alt="Пибимпап с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пибимпап с курицей</h3>
+                <span class="product__weight">350 г</span>
+                <p class="product__desc">Рис, курица, овощи, яйцо, острый соус кочхуджан.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="Пибимпап с курицей" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/bibimbap-govyadina.jpg" alt="Пибимпап с говядиной" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пибимпап с говядиной</h3>
+                <span class="product__weight">350 г</span>
+                <p class="product__desc">Рис, говядина, овощи, яйцо, острый соус кочхуджан.</p>
+                <div class="product__bottom"><span class="product__price">490 ₽</span><button class="btn btn--small add-to-cart" data-name="Пибимпап с говядиной" data-price="490">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/bibimbap-svinina.jpg" alt="Пибимпап со свининой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пибимпап со свининой</h3>
+                <span class="product__weight">350 г</span>
+                <p class="product__desc">Рис, свинина, овощи, яйцо, острый соус кочхуджан.</p>
+                <div class="product__bottom"><span class="product__price">450 ₽</span><button class="btn btn--small add-to-cart" data-name="Пибимпап со свининой" data-price="450">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tom-yam-kurica.jpg" alt="Том Ям с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Том Ям с курицей</h3>
+                <span class="product__weight">630 г</span>
+                <p class="product__desc">Бульон том ям, курица, черри, древесные грибы, кокосовое молоко, лайм, рис.</p>
+                <div class="product__bottom"><span class="product__price">669 ₽</span><button class="btn btn--small add-to-cart" data-name="Том Ям с курицей" data-price="669">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tom-yam-moreprodukty.jpg" alt="Том Ям с морепродуктами" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Том Ям с морепродуктами</h3>
+                <span class="product__weight">650 г</span>
+                <p class="product__desc">Бульон том ям, креветки, кальмар, мидии, грибы, кокосовое молоко, лайм, рис.</p>
+                <div class="product__bottom"><span class="product__price">849 ₽</span><button class="btn btn--small add-to-cart" data-name="Том Ям с морепродуктами" data-price="849">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ЛАПША И РИС ===== -->
+        <section class="menu-category" data-category="noodles">
+          <h2 class="menu-category__title">Лапша и рис</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/udon-kurica.jpg" alt="Удон с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Удон с курицей</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Лапша удон, куриное филе, овощи, соус терияки.</p>
+                <div class="product__bottom"><span class="product__price">390 ₽</span><button class="btn btn--small add-to-cart" data-name="Удон с курицей" data-price="390">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/udon-svinina.jpg" alt="Удон со свининой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Удон со свининой</h3>
+                <span class="product__weight">310 г</span>
+                <p class="product__desc">Лапша удон, свинина, овощи, соус тонкацу, зелёный лук.</p>
+                <div class="product__bottom"><span class="product__price">400 ₽</span><button class="btn btn--small add-to-cart" data-name="Удон со свининой" data-price="400">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/udon-govyadina.jpg" alt="Удон с говядиной" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Удон с говядиной</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Лапша удон, говядина, овощи, соус унаги.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="Удон с говядиной" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tyahan-kurica.jpg" alt="Тяхан с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Тяхан с курицей</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Жареный рис, курица, яйцо, овощи, соевый соус.</p>
+                <div class="product__bottom"><span class="product__price">340 ₽</span><button class="btn btn--small add-to-cart" data-name="Тяхан с курицей" data-price="340">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tyahan-svinina.jpg" alt="Тяхан со свининой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Тяхан со свининой</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Жареный рис, свинина, яйцо, овощи, соевый соус.</p>
+                <div class="product__bottom"><span class="product__price">350 ₽</span><button class="btn btn--small add-to-cart" data-name="Тяхан со свининой" data-price="350">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tyahan-govyadina.jpg" alt="Тяхан с говядиной" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Тяхан с говядиной</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Жареный рис, говядина, яйцо, овощи, соевый соус.</p>
+                <div class="product__bottom"><span class="product__price">390 ₽</span><button class="btn btn--small add-to-cart" data-name="Тяхан с говядиной" data-price="390">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ПИЦЦА ===== -->
+        <section class="menu-category" data-category="pizza">
+          <h2 class="menu-category__title">Пицца</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-margarita.jpg" alt="Пицца Маргарита" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца Маргарита</h3>
+                <span class="product__weight">470 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, томаты, базилик.</p>
+                <div class="product__bottom"><span class="product__price">589 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца Маргарита" data-price="589">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-vetchina.jpg" alt="Пицца с ветчиной" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца с ветчиной</h3>
+                <span class="product__weight">550 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, ветчина.</p>
+                <div class="product__bottom"><span class="product__price">679 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца с ветчиной" data-price="679">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-pepperoni.jpg" alt="Пицца Пепперони" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца Пепперони</h3>
+                <span class="product__weight">520 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, пикантные колбаски пепперони.</p>
+                <div class="product__bottom"><span class="product__price">739 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца Пепперони" data-price="739">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-detskaya.jpg" alt="Пицца Детская" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца Детская</h3>
+                <span class="product__weight">500 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, ветчина, сосиски — нежный вкус для детей.</p>
+                <div class="product__bottom"><span class="product__price">679 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца Детская" data-price="679">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-4-sezona.jpg" alt="Пицца 4 сезона" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца 4 сезона</h3>
+                <span class="product__weight">600 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, ветчина, пепперони, грибы, оливки.</p>
+                <div class="product__bottom"><span class="product__price">779 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца 4 сезона" data-price="779">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-ostraya.jpg" alt="Пицца Острая" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца Острая</h3>
+                <span class="product__weight">540 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, пепперони, халапеньо, острый соус.</p>
+                <div class="product__bottom"><span class="product__price">759 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца Острая" data-price="759">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-myasnaya.jpg" alt="Пицца Мясная" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца Мясная</h3>
+                <span class="product__weight">580 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, говядина, свинина, курица, бекон.</p>
+                <div class="product__bottom"><span class="product__price">709 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца Мясная" data-price="709">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-bekon-yayco.jpg" alt="Пицца с беконом и яйцом" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца с беконом и яйцом</h3>
+                <span class="product__weight">560 г</span>
+                <p class="product__desc">Томатный соус, моцарелла, бекон, яйцо, зелёный лук.</p>
+                <div class="product__bottom"><span class="product__price">759 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца с беконом и яйцом" data-price="759">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ГОРЯЧИЕ РОЛЛЫ ===== -->
+        <section class="menu-category" data-category="hot-rolls">
+          <h2 class="menu-category__title">Горячие роллы</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tempura-semga.jpg" alt="Темпура с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Темпура с семгой</h3>
+                <span class="product__weight">270 г</span>
+                <p class="product__desc">Рис, нори, огурец, сыр креметта, лосось, кляр, сухари панировочные.</p>
+                <div class="product__bottom"><span class="product__price">495 ₽</span><button class="btn btn--small add-to-cart" data-name="Темпура с семгой" data-price="495">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tempura-city-life.jpg" alt="Темпура Сити Лайф" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Темпура Сити Лайф</h3>
+                <span class="product__weight">280 г</span>
+                <p class="product__desc">Рис 140 г, нори 1 шт, огурцы 20 г, тигровые креветки 30 г, снежный краб 30 г, острый соус 5 г, лист салата 15 г, кляр 20 г, панировочные сухари 20 г.</p>
+                <div class="product__bottom"><span class="product__price">520 ₽</span><button class="btn btn--small add-to-cart" data-name="Темпура Сити Лайф" data-price="520">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tempura-kaliforniya.jpg" alt="Темпура Калифорния" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Темпура Калифорния</h3>
+                <span class="product__weight">265 г</span>
+                <p class="product__desc">Рис, нори, огурец, снежный краб, дайкон, лист салата, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">440 ₽</span><button class="btn btn--small add-to-cart" data-name="Темпура Калифорния" data-price="440">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tempura-fila.jpg" alt="Темпура Филадельфия" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Темпура Филадельфия</h3>
+                <span class="product__weight">260 г</span>
+                <p class="product__desc">Рис 140 г, нори 1 шт, лосось 30 г, снежный краб 30 г, маринованный дайкон 20 г, лист салата 15 г, кляр 20 г, панировочные сухари 20 г.</p>
+                <div class="product__bottom"><span class="product__price">540 ₽</span><button class="btn btn--small add-to-cart" data-name="Темпура Филадельфия" data-price="540">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tempura-krevetki.jpg" alt="Темпура с креветками" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Темпура с креветками</h3>
+                <span class="product__weight">265 г</span>
+                <p class="product__desc">Рис, нори, огурец, тигровые креветки, дайкон, лист салата, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">480 ₽</span><button class="btn btn--small add-to-cart" data-name="Темпура с креветками" data-price="480">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/tempura-kurica.jpg" alt="Темпура с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Темпура с курицей</h3>
+                <span class="product__weight">270 г</span>
+                <p class="product__desc">Рис, нори, огурец, сыр креметта, курица терияки, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="Темпура с курицей" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/konvert-semga.jpg" alt="Конверт с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Конверт с семгой</h3>
+                <span class="product__weight">325 г</span>
+                <p class="product__desc">Рис, нори, огурец, креметта, лосось, дайкон, лист салата, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">629 ₽</span><button class="btn btn--small add-to-cart" data-name="Конверт с семгой" data-price="629">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/konvert-krevetki.jpg" alt="Конверт с креветками" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Конверт с креветками</h3>
+                <span class="product__weight">333 г</span>
+                <p class="product__desc">Рис, нори, огурец, креметта, тигровые креветки, дайкон, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">679 ₽</span><button class="btn btn--small add-to-cart" data-name="Конверт с креветками" data-price="679">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/konvert-kurica.jpg" alt="Конверт с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Конверт с курицей</h3>
+                <span class="product__weight">325 г</span>
+                <p class="product__desc">Рис, нори, огурец, креметта, курица терияки, помидор, лист салата, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">489 ₽</span><button class="btn btn--small add-to-cart" data-name="Конверт с курицей" data-price="489">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/konvert-vetchina.jpg" alt="Конверт с ветчиной" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Конверт с ветчиной</h3>
+                <span class="product__weight">335 г</span>
+                <p class="product__desc">Рис, нори, огурец, креметта, ветчина, помидор, лист салата, кляр, сухари.</p>
+                <div class="product__bottom"><span class="product__price">489 ₽</span><button class="btn btn--small add-to-cart" data-name="Конверт с ветчиной" data-price="489">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== РОЛЛЫ ===== -->
+        <section class="menu-category" data-category="rolls">
+          <h2 class="menu-category__title">Роллы</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/filadelfiya.jpg" alt="Филадельфия" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Филадельфия</h3>
+                <span class="product__weight">250 г</span>
+                <p class="product__desc">Рис, нори, лосось, сыр креметта, огурец.</p>
+                <div class="product__bottom"><span class="product__price">620 ₽</span><button class="btn btn--small add-to-cart" data-name="Филадельфия" data-price="620">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/roll-dabl.jpg" alt="Ролл Дабл" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Ролл Дабл</h3>
+                <span class="product__weight">220 г</span>
+                <p class="product__desc">Рис 130 г, нори 1 шт, снежный краб 30 г, маринованный дайкон 20 г, зелёный лук 10 г.</p>
+                <div class="product__bottom"><span class="product__price">450 ₽</span><button class="btn btn--small add-to-cart" data-name="Ролл Дабл" data-price="450">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/kaliforniya.jpg" alt="Калифорния" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Калифорния</h3>
+                <span class="product__weight">230 г</span>
+                <p class="product__desc">Рис, нори, снежный краб, огурец, икра масаго.</p>
+                <div class="product__bottom"><span class="product__price">480 ₽</span><button class="btn btn--small add-to-cart" data-name="Калифорния" data-price="480">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/roll-bekon.jpg" alt="Ролл с беконом" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Ролл с беконом</h3>
+                <span class="product__weight">290 г</span>
+                <p class="product__desc">Рис 130 г, нори 0,5 шт, бекон 40 г, сыр креметта 30 г, лосось 40 г, огурцы 20 г, болгарский перец 20 г, лист салата 10 г.</p>
+                <div class="product__bottom"><span class="product__price">449 ₽</span><button class="btn btn--small add-to-cart" data-name="Ролл с беконом" data-price="449">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/masago-filadelfiya.jpg" alt="Филадельфия Масаго" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Филадельфия Масаго</h3>
+                <span class="product__weight">250 г</span>
+                <p class="product__desc">Рис 130 г, нори 0,5 шт, сыр креметта 30 г, лосось 40 г, огурцы 20 г, масаго 30 г.</p>
+                <div class="product__bottom"><span class="product__price">590 ₽</span><button class="btn btn--small add-to-cart" data-name="Филадельфия Масаго" data-price="590">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/unagi-filadelfiya.jpg" alt="Унаги Филадельфия" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Унаги Филадельфия</h3>
+                <span class="product__weight">250 г</span>
+                <p class="product__desc">Рис, нори, копчёный угорь, сыр креметта, огурец, соус унаги, кунжут.</p>
+                <div class="product__bottom"><span class="product__price">650 ₽</span><button class="btn btn--small add-to-cart" data-name="Унаги Филадельфия" data-price="650">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/roll-futomagi.jpg" alt="Футомаки Филадельфия" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Футомаки Филадельфия</h3>
+                <span class="product__weight">220 г</span>
+                <p class="product__desc">Рис 130 г, нори 1 шт, сыр креметта 30 г, лосось 40 г, огурцы 20 г.</p>
+                <div class="product__bottom"><span class="product__price">560 ₽</span><button class="btn btn--small add-to-cart" data-name="Футомаки Филадельфия" data-price="560">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/ostrya-semga.jpg" alt="Ролл Острая семга" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Ролл Острая семга</h3>
+                <span class="product__weight">198 г</span>
+                <p class="product__desc">Рис 130 г, нори 1 шт, острый соус 6 г, лосось 40 г, огурцы 20 г, зелёный лук 2 г.</p>
+                <div class="product__bottom"><span class="product__price">480 ₽</span><button class="btn btn--small add-to-cart" data-name="Ролл Острая семга" data-price="480">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/roll-krevetka.jpg" alt="Ролл с креветкой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Ролл с креветкой</h3>
+                <span class="product__weight">240 г</span>
+                <p class="product__desc">Рис 130 г, нори 1 шт, тигровые креветки 40 г, огурцы 20 г, маринованный дайкон 20 г, болгарский перец 20 г, лист салата 10 г.</p>
+                <div class="product__bottom"><span class="product__price">520 ₽</span><button class="btn btn--small add-to-cart" data-name="Ролл с креветкой" data-price="520">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/lava-krab.jpg" alt="Лава с крабом" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Лава с крабом</h3>
+                <span class="product__weight">240 г</span>
+                <p class="product__desc">Рис 130 г, нори 1 шт, снежный краб 30 г, огурцы 20 г, маринованный дайкон 20 г, болгарский перец 20 г, лист салата 10 г.</p>
+                <div class="product__bottom"><span class="product__price">510 ₽</span><button class="btn btn--small add-to-cart" data-name="Лава с крабом" data-price="510">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/maki-semga.jpg" alt="Семга маки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Семга маки</h3>
+                <span class="product__weight">110 г</span>
+                <p class="product__desc">Рис, нори, лосось слабосолёный.</p>
+                <div class="product__bottom"><span class="product__price">270 ₽</span><button class="btn btn--small add-to-cart" data-name="Семга маки" data-price="270">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/maki-kappa.jpg" alt="Каппа маки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Каппа маки</h3>
+                <span class="product__weight">110 г</span>
+                <p class="product__desc">Рис, нори, огурец.</p>
+                <div class="product__bottom"><span class="product__price">200 ₽</span><button class="btn btn--small add-to-cart" data-name="Каппа маки" data-price="200">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/maki-krab.jpg" alt="Краб маки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Краб маки</h3>
+                <span class="product__weight">110 г</span>
+                <p class="product__desc">Рис, нори, снежный краб.</p>
+                <div class="product__bottom"><span class="product__price">209 ₽</span><button class="btn btn--small add-to-cart" data-name="Краб маки" data-price="209">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/lava-semga.jpg" alt="Лава с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Лава с семгой</h3>
+                <span class="product__weight">240 г</span>
+                <p class="product__desc">Рис 130 г, нори 1 шт, лосось 30 г, огурцы 20 г, маринованный дайкон 20 г, лава-соус 40 г.</p>
+                <div class="product__bottom"><span class="product__price">540 ₽</span><button class="btn btn--small add-to-cart" data-name="Лава с семгой" data-price="540">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/unagi-maki.jpg" alt="Унаги маки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Унаги маки</h3>
+                <span class="product__weight">110 г</span>
+                <p class="product__desc">Рис 80 г, нори 0,5 шт, копчёный угорь 30 г.</p>
+                <div class="product__bottom"><span class="product__price">330 ₽</span><button class="btn btn--small add-to-cart" data-name="Унаги маки" data-price="330">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/kurica-maki.jpg" alt="Курица маки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Курица маки</h3>
+                <span class="product__weight">110 г</span>
+                <p class="product__desc">Рис 80 г, нори 0,5 шт, курица терияки 30 г.</p>
+                <div class="product__bottom"><span class="product__price">240 ₽</span><button class="btn btn--small add-to-cart" data-name="Курица маки" data-price="240">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/daikon-maki.jpg" alt="Дайкон маки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Дайкон маки</h3>
+                <span class="product__weight">100 г</span>
+                <p class="product__desc">Рис 80 г, нори 0,5 шт, маринованный дайкон 20 г.</p>
+                <div class="product__bottom"><span class="product__price">190 ₽</span><button class="btn btn--small add-to-cart" data-name="Дайкон маки" data-price="190">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== НАБОРЫ ===== -->
+        <section class="menu-category" data-category="sets">
+          <h2 class="menu-category__title">Наборы</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-avto.jpg" alt="Набор Автодорожный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Автодорожный</h3>
+                <p class="product__desc">Пицца 4 сезона 1 шт, пицца Острая 1 шт, УФО Бургер 1 шт, УФО Чикен 1 шт, картофель фри 3 шт, кетчуп 3 шт, кола 2 л 1 шт.</p>
+                <div class="product__bottom"><span class="product__price">2890 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Автодорожный" data-price="2890">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-sergylyah.jpg" alt="Набор Сергелях" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Сергелях</h3>
+                <p class="product__desc">Темпура с семгой 1 шт, темпура Сити Лайф 1 шт, темпура с курицей 1 шт, темпура Филадельфия 1 шт, кола 2 л.</p>
+                <div class="product__bottom"><span class="product__price">2000 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Сергелях" data-price="2000">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-stroutelny.jpg" alt="Набор Строительный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Строительный</h3>
+                <p class="product__desc">УФО Чизбургер 1 шт, УФО Пусан 1 шт, УФО Детская 1 шт, картофель фри 3 шт, луковые кольца (8 шт) 1 шт, кетчуп 3 шт, кола 2 л.</p>
+                <div class="product__bottom"><span class="product__price">2490 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Строительный" data-price="2490">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-prom.jpg" alt="Набор Промышленный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Промышленный</h3>
+                <p class="product__desc">Конверт с курицей 1 шт, конверт с семгой 1 шт, пицца Пепперони 1 шт, ролл Дабл 1 шт, ролл Филадельфия Футомаки 1 шт.</p>
+                <div class="product__bottom"><span class="product__price">2490 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Промышленный" data-price="2490">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-tulagino.jpg" alt="Набор Тулагино" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Тулагино</h3>
+                <p class="product__desc">Ролл Филадельфия 1 шт, Филадельфия Масаго 1 шт, салат Цезарь с курицей 1 шт, ролл с креветкой 1 шт, дайкон маки 1 шт, каппа маки 1 шт, семга маки 1 шт.</p>
+                <div class="product__bottom"><span class="product__price">2390 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Тулагино" data-price="2390">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-centralnyy.jpg" alt="Набор Центральный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Центральный</h3>
+                <span class="product__weight">≈ 2300 г</span>
+                <p class="product__desc">Пицца с ветчиной, 2 Том Яма с курицей, темпура Калифорния и темпура с креветками.</p>
+                <div class="product__bottom"><span class="product__price">2400 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Центральный" data-price="2400">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-taloe-ozero.jpg" alt="Набор Талое озеро" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Талое озеро</h3>
+                <span class="product__weight">1570 г</span>
+                <p class="product__desc">Три пиццы: Пепперони, Детская и С ветчиной.</p>
+                <div class="product__bottom"><span class="product__price">1950 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Талое озеро" data-price="1950">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-marhinskiy.jpg" alt="Набор Мархинский" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Мархинский</h3>
+                <span class="product__weight">1360 г</span>
+                <p class="product__desc">Филадельфия, Калифорния, конверты с курицей и ветчиной, каппа и семга маки.</p>
+                <div class="product__bottom"><span class="product__price">2050 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Мархинский" data-price="2050">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-saisaru.jpg" alt="Набор Сайсары" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Сайсары</h3>
+                <p class="product__desc">Тяхан с курицей 1 шт, тяхан со свининой 1 шт, темпура с креветками 1 шт, темпура Филадельфия 1 шт, темпура Сити Лайф 1 шт, темпура с курицей 1 шт.</p>
+                <div class="product__bottom"><span class="product__price">2290 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Сайсары" data-price="2290">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/set-gagarinskya.jpg" alt="Набор Гагаринская" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Набор Гагаринская</h3>
+                <p class="product__desc">Ролл с беконом 1 шт, ролл с креветкой 1 шт, лава с семгой 1 шт, лава с крабом 1 шт, темпура Сити Лайф 1 шт, темпура с курицей 1 шт.</p>
+                <div class="product__bottom"><span class="product__price">2490 ₽</span><button class="btn btn--small add-to-cart" data-name="Набор Гагаринская" data-price="2490">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ЗАПЕЧЕННЫЕ РОЛЛЫ ===== -->
+        <section class="menu-category" data-category="baked-rolls">
+          <h2 class="menu-category__title">Запеченные роллы</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/zapech-semga.jpg" alt="Запеченный с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Запеченный с семгой</h3>
+                <span class="product__weight">260 г</span>
+                <p class="product__desc">Рис, нори, лосось, огурец, сыр креметта, сырная шапочка.</p>
+                <div class="product__bottom"><span class="product__price">489 ₽</span><button class="btn btn--small add-to-cart" data-name="Запеченный с семгой" data-price="489">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/zapech-ugor.jpg" alt="Запеченный с угрем" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Запеченный с угрем</h3>
+                <span class="product__weight">260 г</span>
+                <p class="product__desc">Рис, нори, копчёный угорь, огурец, креметта, сырная шапочка, соус унаги.</p>
+                <div class="product__bottom"><span class="product__price">495 ₽</span><button class="btn btn--small add-to-cart" data-name="Запеченный с угрем" data-price="495">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/zapech-kurica.jpg" alt="Запеченный с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Запеченный с курицей</h3>
+                <span class="product__weight">250 г</span>
+                <p class="product__desc">Рис, нори, курица терияки, огурец, креметта, сырная шапочка.</p>
+                <div class="product__bottom"><span class="product__price">450 ₽</span><button class="btn btn--small add-to-cart" data-name="Запеченный с курицей" data-price="450">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/zapech-kaliforniya.jpg" alt="Калифорния запеченный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Калифорния запеченный</h3>
+                <span class="product__weight">265 г</span>
+                <p class="product__desc">Рис, нори, снежный краб, огурец, икра масаго, сырная шапочка.</p>
+                <div class="product__bottom"><span class="product__price">480 ₽</span><button class="btn btn--small add-to-cart" data-name="Калифорния запеченный" data-price="480">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/zapech-filadelfiya.jpg" alt="Филадельфия запеченная" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Филадельфия запеченная</h3>
+                <span class="product__weight">280 г</span>
+                <p class="product__desc">Рис, нори, лосось, сыр креметта, огурец, сырная шапочка.</p>
+                <div class="product__bottom"><span class="product__price">769 ₽</span><button class="btn btn--small add-to-cart" data-name="Филадельфия запеченная" data-price="769">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/chiken-chips.jpg" alt="Чикен чипс запеченный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Чикен чипс запеченный</h3>
+                <span class="product__weight">280 г</span>
+                <p class="product__desc">Рис, нори, курица терияки, огурцы, сыр креметта, чипсы, чесночно-сырный соус, зелёный лук.</p>
+                <div class="product__bottom"><span class="product__price">520 ₽</span><button class="btn btn--small add-to-cart" data-name="Чикен чипс запеченный" data-price="520">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/xapech-city-life.jpg" alt="Запеченный ролл Сити Лайф" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Запеченный ролл Сити Лайф</h3>
+                <span class="product__weight">280 г</span>
+                <p class="product__desc">Рис, нори, снежный краб, дайкон, огурцы, семга, масаго, соус шапка, зелёный лук.</p>
+                <div class="product__bottom"><span class="product__price">560 ₽</span><button class="btn btn--small add-to-cart" data-name="Запеченный ролл Сити Лайф" data-price="560">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ФРИТЮРНЫЕ БЛЮДА ===== -->
+        <section class="menu-category" data-category="fried">
+          <h2 class="menu-category__title">Фритюрные блюда</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/syrnye-palochki.jpg" alt="Сырные палочки" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Сырные палочки</h3>
+                <span class="product__weight">135 г</span>
+                <p class="product__desc">Сыр в хрустящей панировке, обжаренный во фритюре.</p>
+                <div class="product__bottom"><span class="product__price">370 ₽</span><button class="btn btn--small add-to-cart" data-name="Сырные палочки" data-price="370">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/korndog.jpg" alt="Корн-дог" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Корн-дог</h3>
+                <span class="product__weight">150 г</span>
+                <p class="product__desc">Сосиски в кукурузном кляре и панировке, обжаренные во фритюре.</p>
+                <div class="product__bottom"><span class="product__price">290 ₽</span><button class="btn btn--small add-to-cart" data-name="Корн-дог" data-price="290">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/kartofel-fri.jpg" alt="Картофель фри" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Картофель фри</h3>
+                <span class="product__weight">120 г</span>
+                <p class="product__desc">Хрустящий картофель фри с солью.</p>
+                <div class="product__bottom"><span class="product__price">229 ₽</span><button class="btn btn--small add-to-cart" data-name="Картофель фри" data-price="229">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/kartofel-aydaho.jpg" alt="Картофель Айдахо" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Картофель Айдахо</h3>
+                <span class="product__weight">150 г</span>
+                <p class="product__desc">Картофельные дольки со специями, обжаренные во фритюре.</p>
+                <div class="product__bottom"><span class="product__price">229 ₽</span><button class="btn btn--small add-to-cart" data-name="Картофель Айдахо" data-price="229">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/naggetsy.jpg" alt="Наггетсы 4/6/8 шт" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Наггетсы 4/6/8 шт</h3>
+                <span class="product__weight">4/6/8 шт</span>
+                <p class="product__desc">Куриные наггетсы в хрустящей панировке, на выбор 4, 6 или 8 штук.</p>
+                <div class="product__bottom"><span class="product__price">220 ₽</span><button class="btn btn--small add-to-cart" data-name="Наггетсы 4/6/8 шт" data-price="220">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/lukov-kolca.jpg" alt="Луковые кольца 4/6/8 шт" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Луковые кольца 4/6/8 шт</h3>
+                <span class="product__weight">4/6/8 шт</span>
+                <p class="product__desc">Луковые кольца в хрустящей панировке, на выбор 4, 6 или 8 штук.</p>
+                <div class="product__bottom"><span class="product__price">240 ₽</span><button class="btn btn--small add-to-cart" data-name="Луковые кольца 4/6/8 шт" data-price="240">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ПИЦЦА-РОЛЛЫ ===== -->
+        <section class="menu-category" data-category="pizza-rolls">
+          <h2 class="menu-category__title">Пицца-роллы</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-roll-semga.jpg" alt="Пицца-ролл с семгой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца-ролл с семгой</h3>
+                <span class="product__weight">320 г</span>
+                <p class="product__desc">Рис, нори, лосось, креметта, томаты, моцарелла, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">490 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца-ролл с семгой" data-price="490">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-roll-kurica.jpg" alt="Пицца-ролл с курицей" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца-ролл с курицей</h3>
+                <span class="product__weight">320 г</span>
+                <p class="product__desc">Рис, нори, курица, креметта, томаты, моцарелла, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца-ролл с курицей" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-roll-myaso.jpg" alt="Пицца-ролл с мясом (острый)" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца-ролл с мясом (острый)</h3>
+                <span class="product__weight">330 г</span>
+                <p class="product__desc">Рис, нори, говядина, креметта, томаты, моцарелла, острый соус.</p>
+                <div class="product__bottom"><span class="product__price">450 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца-ролл с мясом (острый)" data-price="450">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pizza-roll-krab.jpg" alt="Пицца-ролл с крабом" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пицца-ролл с крабом</h3>
+                <span class="product__weight">320 г</span>
+                <p class="product__desc">Рис, нори, снежный краб, креметта, томаты, моцарелла, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">420 ₽</span><button class="btn btn--small add-to-cart" data-name="Пицца-ролл с крабом" data-price="420">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ЗАКУСКИ ===== -->
+        <section class="menu-category" data-category="snacks">
+          <h2 class="menu-category__title">Закуски</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/shaurma-klassik.jpg" alt="Шаурма Классическая" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Шаурма Классическая</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Лаваш, курица, капуста, помидор, огурец, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">350 ₽</span><button class="btn btn--small add-to-cart" data-name="Шаурма Классическая" data-price="350">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/shaurma-ostraya.jpg" alt="Шаурма Острая" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Шаурма Острая</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Лаваш, курица, капуста, помидор, огурец, острый соус.</p>
+                <div class="product__bottom"><span class="product__price">360 ₽</span><button class="btn btn--small add-to-cart" data-name="Шаурма Острая" data-price="360">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/shaurma-syr.jpg" alt="Шаурма с сыром" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Шаурма с сыром</h3>
+                <span class="product__weight">320 г</span>
+                <p class="product__desc">Лаваш, курица, сыр, капуста, помидор, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">370 ₽</span><button class="btn btn--small add-to-cart" data-name="Шаурма с сыром" data-price="370">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ГОРЯЧЕЕ ===== -->
+        <section class="menu-category" data-category="hot">
+          <h2 class="menu-category__title">Горячее</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gril-mini.jpg" alt="Гриль мини" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гриль мини</h3>
+                <span class="product__weight">890 г</span>
+                <p class="product__desc">Голень 3 шт 390 г, сосиска кабаносси 3 шт 300 г, картофель айдахо 200 г.</p>
+                <div class="product__bottom"><span class="product__price">990 ₽</span><button class="btn btn--small add-to-cart" data-name="Гриль мини" data-price="990">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gril-standart.jpg" alt="Гриль стандарт" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гриль стандарт</h3>
+                <span class="product__weight">794 г</span>
+                <p class="product__desc">Наггетсы 6 шт 116 г, курица в кляре 1 шт 178 г, картофель фри 200 г.</p>
+                <div class="product__bottom"><span class="product__price">1190 ₽</span><button class="btn btn--small add-to-cart" data-name="Гриль стандарт" data-price="1190">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gril-gurman.jpg" alt="Гриль гурман" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гриль гурман</h3>
+                <span class="product__weight">926 г</span>
+                <p class="product__desc">Луковые кольца 6 шт 70 г, сосиска кабаносси 3 шт 300 г, картофель айдахо 200 г, голень 3 шт 534 г.</p>
+                <div class="product__bottom"><span class="product__price">1390 ₽</span><button class="btn btn--small add-to-cart" data-name="Гриль гурман" data-price="1390">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gril-chiken.jpg" alt="Гриль чикен" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гриль чикен</h3>
+                <span class="product__weight">1298 г</span>
+                <p class="product__desc">Курица в кляре 1 шт 178 г, наггетсы 6 шт 116 г, картофель фри 200 г, голень 3 шт 534 г.</p>
+                <div class="product__bottom"><span class="product__price">1790 ₽</span><button class="btn btn--small add-to-cart" data-name="Гриль чикен" data-price="1790">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gril-fest.jpg" alt="Гриль фест" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гриль фест</h3>
+                <span class="product__weight">1354 г</span>
+                <p class="product__desc">Голень 2 шт 356 г, сосиска кабаносси 2 шт 200 г, наггетсы 4 шт 80 г, луковые кольца 4 шт 50 г, сырные палочки 4 шт 90 г, курица в кляре 1 шт 178 г, картофель айдахо 200 г, картофель фри 200 г.</p>
+                <div class="product__bottom"><span class="product__price">1990 ₽</span><button class="btn btn--small add-to-cart" data-name="Гриль фест" data-price="1990">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== ПИРОГИ ===== -->
+        <section class="menu-category" data-category="pies">
+          <h2 class="menu-category__title">Пироги</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-kartofel.jpg" alt="Пирог с картофелем" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с картофелем</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с картофелем и луком.</p>
+                <div class="product__bottom"><span class="product__price">500 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с картофелем" data-price="500">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-losos.jpg" alt="Пирог с лососем" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с лососем</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с лососем и луком.</p>
+                <div class="product__bottom"><span class="product__price">829 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с лососем" data-price="829">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-vetchina-syr.jpg" alt="Пирог с ветчиной и сыром" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с ветчиной и сыром</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с ветчиной и сыром.</p>
+                <div class="product__bottom"><span class="product__price">580 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с ветчиной и сыром" data-price="580">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-govyadina-svinina.jpg" alt="Пирог с говядиной и свининой" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с говядиной и свининой</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с говядиной и свининой.</p>
+                <div class="product__bottom"><span class="product__price">580 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с говядиной и свининой" data-price="580">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-kartofel-griby.jpg" alt="Пирог с картофелем и грибами" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с картофелем и грибами</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с картофелем и грибами.</p>
+                <div class="product__bottom"><span class="product__price">580 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с картофелем и грибами" data-price="580">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-kurica-griby.jpg" alt="Пирог с курицей и грибами" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с курицей и грибами</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с курицей и грибами.</p>
+                <div class="product__bottom"><span class="product__price">580 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с курицей и грибами" data-price="580">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/pirog-kurica-syr.jpg" alt="Пирог с курицей и сыром" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Пирог с курицей и сыром</h3>
+                <span class="product__weight">1000 г</span>
+                <p class="product__desc">Домашний пирог с курицей и сыром.</p>
+                <div class="product__bottom"><span class="product__price">580 ₽</span><button class="btn btn--small add-to-cart" data-name="Пирог с курицей и сыром" data-price="580">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== БУУЗЫ, ГЕДЗА ===== -->
+        <section class="menu-category" data-category="buuzy">
+          <h2 class="menu-category__title">Буузы, гедза</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/buuzy-9.jpg" alt="Буузы (9 шт)" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Буузы (9 шт)</h3>
+                <span class="product__weight">540 г</span>
+                <p class="product__desc">Сочные буузы с говядиной и свининой, приготовленные на пару, 9 штук.</p>
+                <div class="product__bottom"><span class="product__price">959 ₽</span><button class="btn btn--small add-to-cart" data-name="Буузы (9 шт)" data-price="959">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/buuzy-5.jpg" alt="Буузы (5 шт)" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Буузы (5 шт)</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Сочные буузы с говядиной и свининой, приготовленные на пару, 5 штук.</p>
+                <div class="product__bottom"><span class="product__price">569 ₽</span><button class="btn btn--small add-to-cart" data-name="Буузы (5 шт)" data-price="569">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gedza-15.jpg" alt="Гедза (15 шт)" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гедза (15 шт)</h3>
+                <span class="product__weight">450 г</span>
+                <p class="product__desc">Японские пельмени гедза со свининой и овощами, 15 штук.</p>
+                <div class="product__bottom"><span class="product__price">829 ₽</span><button class="btn btn--small add-to-cart" data-name="Гедза (15 шт)" data-price="829">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/gedza-7.jpg" alt="Гедза (7 шт)" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Гедза (7 шт)</h3>
+                <span class="product__weight">210 г</span>
+                <p class="product__desc">Японские пельмени гедза со свининой и овощами, 7 штук.</p>
+                <div class="product__bottom"><span class="product__price">469 ₽</span><button class="btn btn--small add-to-cart" data-name="Гедза (7 шт)" data-price="469">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== БУРГЕРЫ ===== -->
+        <section class="menu-category" data-category="burgers">
+          <h2 class="menu-category__title">Бургеры</h2>
+          <div class="products">
+            <article class="product">
+              <div class="product__image"><img src="images/menu/burger-tehasets.jpg" alt="Бургер Техасец" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Бургер Техасец</h3>
+                <span class="product__weight">350 г</span>
+                <p class="product__desc">Булка бриошь, говяжья котлета, бекон, сыр чеддер, лук, соус барбекю.</p>
+                <div class="product__bottom"><span class="product__price">549 ₽</span><button class="btn btn--small add-to-cart" data-name="Бургер Техасец" data-price="549">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/burger-original.jpg" alt="Бургер Оригинальный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Бургер Оригинальный</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Булка бриошь, говяжья котлета, салат, помидор, огурец, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">479 ₽</span><button class="btn btn--small add-to-cart" data-name="Бургер Оригинальный" data-price="479">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/burger-ognennyy.jpg" alt="Бургер Огненный" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Бургер Огненный</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Булка бриошь, говяжья котлета, халапеньо, сыр, острый соус.</p>
+                <div class="product__bottom"><span class="product__price">460 ₽</span><button class="btn btn--small add-to-cart" data-name="Бургер Огненный" data-price="460">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/burger-zavtrak-drovoseka.jpg" alt="Бургер Завтрак дровосека" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Бургер Завтрак дровосека</h3>
+                <span class="product__weight">320 г</span>
+                <p class="product__desc">Булка бриошь, котлета, яйцо, бекон, сыр, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">470 ₽</span><button class="btn btn--small add-to-cart" data-name="Бургер Завтрак дровосека" data-price="470">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/burger-chiz.jpg" alt="Чизбургер" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Чизбургер</h3>
+                <span class="product__weight">280 г</span>
+                <p class="product__desc">Булка бриошь, говяжья котлета, двойной чеддер, огурец, фирменный соус.</p>
+                <div class="product__bottom"><span class="product__price">489 ₽</span><button class="btn btn--small add-to-cart" data-name="Чизбургер" data-price="489">В корзину</button></div>
+              </div>
+            </article>
+            <article class="product">
+              <div class="product__image"><img src="images/menu/burger-gavayskiy.jpg" alt="Бургер Гавайский" loading="lazy"></div>
+              <div class="product__info">
+                <h3 class="product__title">Бургер Гавайский</h3>
+                <span class="product__weight">300 г</span>
+                <p class="product__desc">Булка бриошь, куриная котлета, ананас, сыр, лист салата, соус.</p>
+                <div class="product__bottom"><span class="product__price">460 ₽</span><button class="btn btn--small add-to-cart" data-name="Бургер Гавайский" data-price="460">В корзину</button></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Мини-корзина -->
+  <div class="mini-cart" id="mini-cart">
+    <div class="mini-cart__info">
+      <span class="mini-cart__count"><span id="cart-count">0</span> <span id="cart-word">товаров</span></span>
+      <span class="mini-cart__total">Итого: <span id="total-price">0</span> ₽</span>
+    </div>
+    <div class="mini-cart__actions">
+      <button type="button" class="mini-cart__clear" id="clear-cart-btn" title="Удалить все позиции" aria-label="Удалить все позиции" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/><path d="M10 11v5m4-5v5"/></svg>
+        <span>Очистить</span>
+      </button>
+      <button class="btn mini-cart__btn" id="checkout-btn">Оформить заказ</button>
+    </div>
+  </div>
+
+  <!-- Модальное окно -->
+  <div class="modal" id="checkout-modal">
+    <div class="modal__overlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modal-close" aria-label="Закрыть">×</button>
+      <h2 class="modal__title">Оформление заказа</h2>
+      <div class="modal__items" id="modal-items"></div>
+      <form class="checkout-form" id="checkout-form">
+        <div class="form-group">
+          <label for="customer-name">Ваше имя</label>
+          <input type="text" id="customer-name" placeholder="Например, Айтал" required>
+        </div>
+        <div class="form-group">
+          <label for="customer-phone">Телефон</label>
+          <input type="tel" id="customer-phone" placeholder="+7 (___) ___-__-__" required>
+        </div>
+        <div class="form-group">
+          <label>Способ получения</label>
+          <div class="radio-group">
+            <label class="radio"><input type="radio" name="delivery" value="delivery" checked><span>Доставка</span></label>
+            <label class="radio"><input type="radio" name="delivery" value="pickup"><span>Самовывоз</span></label>
+          </div>
+        </div>
+        <div class="form-group" id="address-group">
+          <label for="customer-address">Адрес доставки</label>
+          <input type="text" id="customer-address" placeholder="Улица, дом, квартира">
+        </div>
+        <div class="form-group">
+          <label>Способ оплаты</label>
+          <div class="radio-group payment-grid">
+            <label class="radio"><input type="radio" name="payment" value="cash" checked><svg class="pay-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="11" rx="2"/><circle cx="12" cy="12.5" r="2.5"/></svg><span>Наличные</span></label>
+            <label class="radio"><input type="radio" name="payment" value="qr"><svg class="pay-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h3v3h-3zm3 3h3v3h-3z"/></svg><span>QR-код</span></label>
+            <label class="radio"><input type="radio" name="payment" value="card"><svg class="pay-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Картой</span></label>
+            <label class="radio"><input type="radio" name="payment" value="sbp"><svg class="pay-icon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13h5l-1 8 8-10h-5z"/></svg><span>СБП</span></label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="customer-comment">Комментарий</label>
+          <textarea id="customer-comment" rows="2" placeholder="Пожелания к заказу"></textarea>
+        </div>
+        <div class="modal__summary"><span>К оплате:</span><strong id="modal-total">0 ₽</strong></div>
+        <button type="submit" class="btn btn--full">Подтвердить</button>
+      </form>
+    </div>
+  </div>
+  
+  <script src="icons.js"></script>
+  <script src="ui.js"></script>
+  <script src="script.js"></script>
+  <script src="catalog.js"></script>
+  
+  
+</body>
+</html>
